@@ -1,10 +1,28 @@
-#report { max-width: 54rem; }
+#report { max-width: 78rem; }
+.report-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+#report .report-hero p { margin: 0; max-width: 50ch; }
+.report-hero img { height: 100%; }
+.report-layout { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); margin-top: 2rem; align-items: start; }
+.topic-menu { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; background: #fffaf7; border: 1px solid #d6bdcf; border-radius: .75rem; padding: 1rem; text-transform: none; }
+#report .topic-menu h2 { margin-top: 0; }
+.topic-menu ul { display: block; }
+.topic-menu a { display: block; padding: .4rem .5rem; text-decoration: none; border-radius: .3rem; }
+.topic-menu a:hover, .topic-menu a[aria-current] { background: var(--store-cream); text-decoration: underline; }
+.report-content [id] { scroll-margin-top: 1rem; }
+@media (max-width: 48rem) {
+  .report-hero { grid-template-columns: 1fr; }
+  .report-hero img { height: auto; }
+  .report-layout { grid-template-columns: minmax(0, 1fr); }
+  .topic-menu { position: static; max-height: none; }
+  .topic-menu ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .25rem; justify-content: start; }
+}
 #report h1 { font: 400 clamp(2.25rem, 6vw, 4rem)/1.1 Georgia, serif; }
 #report h2 { margin: 2rem 0 .7rem; transform: none; }
 #report p { margin: .75rem 0; }
 #report a { color: var(--store-brown); text-underline-offset: .15em; }
-#report details { margin: .65rem 0; padding: .35rem 1rem; background: #fffaf7; border: 1px solid #d6bdcf; border-radius: .75rem; }
+#report details, #report .report-content > section { margin: .65rem 0; padding: .35rem 1rem; background: #fffaf7; border: 1px solid #d6bdcf; border-radius: .75rem; }
 #report summary { cursor: pointer; padding-block: .65rem; font-weight: bold; }
+#report .report-content > section > h2 { margin: 0; padding-block: .65rem; font: inherit; font-weight: bold; }
 #report table { width: 100%; border-collapse: collapse; }
 #report caption { text-align: left; font-weight: bold; padding-block: .75rem; }
 #report th, #report td { text-align: left; padding: .5rem; border-bottom: 1px solid #b99ba4; }

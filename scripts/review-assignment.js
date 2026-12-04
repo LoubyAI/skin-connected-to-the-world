@@ -23,12 +23,28 @@ try {
       if (path === product) await expect(page.locator('#name')).toBeVisible()
       if (path === '/bag.html') await expect(page.locator('#bag-message')).toHaveText('Your bag is empty.')
       if (path === '/report.html') {
-        for (const summary of await page.locator('details summary').all()) {
-          if (await summary.evaluate(s => s.parentElement.open)) continue
-          await summary.focus()
-          await page.keyboard.press('Enter')
-          await expect(summary.locator('..')).toHaveAttribute('open', '')
+        const links = page.locator('.topic-menu a')
+        const visibleTopic = page.locator('.report-content > section:visible')
+        await expect(links).toHaveCount(9)
+        await expect(visibleTopic).toHaveCount(1)
+        await expect(visibleTopic.getByRole('heading', { level: 2 })).toHaveText('The Two APIs')
+        for (const link of await links.all()) {
+          if (width === 1280) {
+            await link.click()
+          } else {
+            await link.focus()
+            await page.keyboard.press('Enter')
+          }
+          await expect(link).toHaveAttribute('aria-current', 'location')
+          await expect(visibleTopic).toHaveCount(1)
+          await expect(visibleTopic.getByRole('heading', { level: 2 })).toHaveText(await link.innerText())
+          for (const summary of await visibleTopic.locator('details summary').all()) {
+            await summary.focus()
+            await page.keyboard.press('Enter')
+            await expect(summary.locator('..')).toHaveAttribute('open', '')
+          }
         }
+        await links.first().click()
       } else {
         await expect(page.locator('a[href$="report.html"]').first()).toBeVisible()
       }
