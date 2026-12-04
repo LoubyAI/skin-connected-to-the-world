@@ -1,0 +1,12 @@
+#report { max-width: 54rem; }
+#report h1 { font: 400 clamp(2.25rem, 6vw, 4rem)/1.1 Georgia, serif; }
+#report h2 { margin: 2rem 0 .7rem; transform: none; }
+#report p { margin: .75rem 0; }
+#report a { color: var(--store-brown); text-underline-offset: .15em; }
+#report details { margin: .65rem 0; padding: .35rem 1rem; background: #fffaf7; border: 1px solid #d6bdcf; border-radius: .75rem; }
+#report summary { cursor: pointer; padding-block: .65rem; font-weight: bold; }
+#report table { width: 100%; border-collapse: collapse; }
+#report caption { text-align: left; font-weight: bold; padding-block: .75rem; }
+#report th, #report td { text-align: left; padding: .5rem; border-bottom: 1px solid #b99ba4; }
+#report thead { background: var(--store-cream); }
+#report pre, #report code { white-space: pre-wrap; overflow-wrap: anywhere; }

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connected to the World | Skins</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body class="store-page">
+  <a class="skip" href="#report">Skip to report</a>
+  <header class="store-header">
+    <a class="store-brand" href="index.html">Skins</a>
+    <nav aria-label="Main navigation"><ul><li><a class="n" href="shop.html">Shop</a></li><li><a class="n" href="bag.html">Bag</a></li></ul></nav>
+  </header>
+  <main id="report" class="store-main">
+    <h1>Connected to the World</h1>
+    <p>What does “Glycerin” on a pot of face cream mean? Skins lets you read a product’s ingredient list and look up one name while keeping the rest of the label in view.</p>
+    <p>Browse four skincare products, filter the catalogue or keep a bag in your browser. Prices, offers and shipping text belong to the fictional school shop. The bag calculates a demo subtotal. There is no checkout.</p>
+    <p><a href="product.html?barcode=4005808890576">Try the NIVEA cream</a>. Open <strong>Show ingredients</strong> and choose <strong>Glycerin</strong>. Compare the spelling on the label with the chemical record.</p>
+
+    <h2>From a package to a chemical record</h2>
+    <details open><summary>Why use two APIs?</summary>
+      <p>Open Beauty Facts can identify a particular package by its barcode. It provides the brand, product name, photo and label text. The shop ships saved names and photos so the catalogue can open straight away. Opening the ingredient list asks the server for the label.</p>
+      <p>PubChem describes individual chemicals. After you choose a term from the label, the server looks up that name, reads its compound ID (CID), then asks for alternative names using the ID. This connects a word printed on a package to a specific chemical record. A term such as “Parfum” can cover a mixture.</p>
+    </details>
+    <details><summary>What are a request, endpoint, parameter and JSON?</summary>
+      <p>An API is an agreed way for programs to ask each other for information. A <strong>request</strong> is the question sent over the network. An <strong>endpoint</strong> is the address that answers a particular kind of question. <strong>Parameters</strong> narrow down what you want.</p>
+      <p>For NIVEA, the shop sends a GET request (a request to read) to Open Beauty Facts at <code>/api/v3/product/4005808890576.json</code>. The number identifies the package. The <code>fields</code> parameter asks for <code>code,brands,product_name,ingredients_text</code>.</p>
+      <p><strong>JSON</strong> is a text format that pairs field names with values. Here is a shortened excerpt from the glycerin response.</p>
+      <pre><code>{"CID": 753, "Title": "Glycerol", "IUPACName": "propane-1,2,3-triol"}</code></pre>
+      <p>The page displays the title, the systematic chemical name, up to five alternative names, and a link to the original record. The full product label stays visible below.</p>
+    </details>
+    <details><summary>What happens while a source is slow or unavailable?</summary>
+      <p>The page announces when it is loading a label or looking up a name. Selecting another ingredient clears the previous result. The server spaces out requests, shares identical lookups and keeps successful provider responses for up to 24 hours.</p>
+      <p>If a label is missing, empty or unavailable, Skins identifies the saved Open Beauty Facts copy on screen. A “retrieved within the last 24 hours” label may come from the running server’s cache. A fresh-server test is how we checked a new request.</p>
+      <p>The app does not substitute the saved PubChem test files during an outage. A missing match gets an explanation. A temporary failure invites a retry, including a waiting time when available. An absent chemical name or list of alternatives is shown as “None supplied.”</p>
+    </details>
+
+    <h2>Design and accessibility</h2>
+    <details><summary>How did Figma MCP help?</summary>
+      <p>A Model Context Protocol (MCP) server lets an AI use tools provided by another application. We chose Figma’s server because it could read the original Skins design. In this review it returned the layers of <em>Desktop - 1</em>, frame 1:5, measuring 1440 × 1307.</p>
+      <p>We compared the hero, four category tiles, featured section and footer with the homepage. This guided where to put the report link and let us reuse the shop’s existing colours and typography. The original frame contains demo artwork and different navigation wording. This was a structural comparison. Earlier notes mention a screenshot call, but the stored frame metadata documents this review’s actual call.</p>
+      <p><a href="/report-evidence/figma-desktop.xml">Frame layers returned by Figma</a> · <a href="https://www.figma.com/design/NMW41IDa9X5FAsLPRxMyoq/Projects?node-id=1-5">Original design (may require access)</a></p>
+    </details>
+    <details><summary>How did the Accessibility skill help?</summary>
+      <p>An AI skill is a reusable set of written instructions for a task. We read the Accessibility skill and its companion specification from the earlier “Accessability - Skin” school project. Its rules cover meaningful names, native controls, visible keyboard focus and feedback that assistive software can announce.</p>
+      <p>We applied those rules to this report’s native expandable sections, skip link and focus indicators, and gave the homepage search a name and a keyboard-operated submit button. Decorative images have empty descriptions so they are skipped when read aloud. Axe is a separate automated checker used to test the result.</p>
+      <p><a href="/report-evidence/accessibility-skill.md">Read the skill used in this review</a> · <a href="/report-evidence/accessibility-check.json">Expanded product accessibility scan</a></p>
+    </details>
+
+    <h2>Testing and evidence</h2>
+    <p>Local checks on 4 December 2026 used the running Express shop and Microsoft Edge. The first browser launch lacked the expected Chromium installation. A run with restricted network access correctly failed its live-label assertion. The table shows the subsequent network-enabled run with an empty server cache at startup.</p>
+    <table>
+      <caption>Labels received and PubChem selections displayed together</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col">Label entries</th><th scope="col">Selected term and compound ID</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Aroma zone serum</th><td>14</td><td>Niacinamide · 936</td></tr>
+        <tr><th scope="row">Bioderma cleanser</th><td>10</td><td>XYLITOL · 6912</td></tr>
+        <tr><th scope="row">NIVEA cream</th><td>37</td><td>Glycerin · 753</td></tr>
+        <tr><th scope="row">CeraVe lotion</th><td>25</td><td>GLYCERIN · 753</td></tr>
+      </tbody>
+    </table>
+    <p><a href="/report-evidence/browser-check.json">Full browser results and responses</a> · <a href="/report-evidence/product-and-ingredient.png">Product and ingredient screenshot</a></p>
+    <p>A separate check sent 12 new requests directly to the providers. For each product, the barcode and full label, chemical ID and name, and displayed synonyms matched the browser results. All 12 requests returned HTTP 200 (success). <a href="/report-evidence/source-check.json">Provider comparisons and external link results</a></p>
+    <details><summary>Shopping, errors and accessibility checks</summary>
+      <p>The live suite checked all four photos, product links and filters, keyboard opening of the label, matching chemical IDs and displayed synonyms. Adding NIVEA to the bag gave £6.50. The bag survived a reload and removing the item emptied it.</p>
+      <p>The controlled server test (<code>npm test</code>) supplied simulated provider responses. It passed checks for the saved label, a missing compound, temporary failure, a shared pause after a rate limit, retry timing and rejection of a term absent from the product. The browser suite separately simulated slow and failed requests and retried them.</p>
+      <p>The expanded NIVEA view passed 25 axe rules with zero reported violations. Automated checks cover particular pages and states. Screen-reader use and physical phones remain unverified.</p>
+      <p>At widths of 375 and 1280 pixels, the home, shop, product, bag and report pages fitted the viewport. Axe reported zero violations in these ten views. The report sections opened with Enter. All four demo prices matched between the shop and the product pages. All 17 external link addresses tested returned HTTP 200. Opening a private Figma file can still require permission.</p>
+      <p><a href="/report-evidence/review-check.json">Report, responsive layout and navigation checks</a></p>
+    </details>
+    <details><summary>What needed fixing, and what did we learn?</summary>
+      <p>The supplied folder had API code and saved evidence for three products, but the catalogue had grown to four. The reported HTML report and its links were missing. We created this report, repaired homepage destinations, connected the existing search field to the catalogue, and reran the four-product test.</p>
+      <p>A package barcode and a compound ID answer different questions. Keeping both visible makes a result traceable, even when “Glycerin” and “Glycerol” look like different ingredients. Testing also showed why a populated page alone proves very little about network access: the saved label looked complete when the network was blocked.</p>
+    </details>
+    <details><summary>Assignment checklist and publication</summary>
+      <p>Completed locally: two APIs used together, a Figma MCP read, an Accessibility skill applied, a data-driven shop with a working bag, and this interactive report. The linked files above record the checks.</p>
+      <p>Publication is pending. The server handles ingredient lookups and reads SQLite. The project includes a Render web service configuration with a read-only public catalogue. The public URL, report and live provider access on that host still need verification after deployment.</p>
+    </details>
+    <h2>Documentation</h2>
+    <p><a href="https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/">Product Opener API documentation</a> · <a href="https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest">PubChem PUG REST</a> · <a href="https://developers.figma.com/docs/figma-mcp-server/">Figma MCP server</a> · <a href="https://render.com/docs/deploy-node-express-app">Express hosting on Render</a></p>
+  </main>
+  <footer class="store-footer"><a href="index.html">Skins home</a><a href="shop.html">Browse the shop</a></footer>
+</body>
+</html>

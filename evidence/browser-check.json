@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-04T09:56:46.292Z",
+  "browser": "157.0.4341.60",
+  "products": [
+    {
+      "barcode": "00432401",
+      "name": "Aroma zone Sérum Niacinamide 10%, cuivre & zinc",
+      "selected": "Niacinamide",
+      "label": {
+        "text": "Aqua, Niacinamide, Salix Nigra Bark Extract, Zinc PCA, sodium Hyaluronate, Copper PCA, Biosaccharide Gum-1, Glycerin, Levulinic Acid, Sodium Levulinate, Glyceryl Caprylate, Sodium Anisate, Sodium Hydroxide, Tetrasodium Glutamate Diacetate",
+        "ingredients": [
+          "Aqua",
+          "Niacinamide",
+          "Salix Nigra Bark Extract",
+          "Zinc PCA",
+          "sodium Hyaluronate",
+          "Copper PCA",
+          "Biosaccharide Gum-1",
+          "Glycerin",
+          "Levulinic Acid",
+          "Sodium Levulinate",
+          "Glyceryl Caprylate",
+          "Sodium Anisate",
+          "Sodium Hydroxide",
+          "Tetrasodium Glutamate Diacetate"
+        ],
+        "saved": false
+      },
+      "compound": {
+        "cid": 936,
+        "title": "Nicotinamide",
+        "chemicalName": "pyridine-3-carboxamide",
+        "alternatives": [
+          "niacinamide",
+          "3-Pyridinecarboxamide",
+          "pyridine-3-carboxamide",
+          "Nicotinic acid amide",
+          "Aminicotin"
+        ],
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/936"
+      }
+    },
+    {
+      "barcode": "3401345935571",
+      "name": "Bioderma Sensibio H2O Micellar Water",
+      "selected": "XYLITOL",
+      "label": {
+        "text": "AQUA/WATER/EAU, PEG-6 CAPRYLIC/CAPRIC GLYCERIDES, FRUCTOOLIGOSACCHARIDES, MANNITOL, XYLITOL, RHAMNOSE, CUCUMIS SATIVUS (CUCUMBER) FRUIT EXTRACT, PROPYLENE GLYCOL, CETRIMONIUM BROMIDE, DISODIUM EDTA. [BI 446]",
+        "ingredients": [
+          "AQUA/WATER/EAU",
+          "PEG-6 CAPRYLIC/CAPRIC GLYCERIDES",
+          "FRUCTOOLIGOSACCHARIDES",
+          "MANNITOL",
+          "XYLITOL",
+          "RHAMNOSE",
+          "CUCUMIS SATIVUS (CUCUMBER) FRUIT EXTRACT",
+          "PROPYLENE GLYCOL",
+          "CETRIMONIUM BROMIDE",
+          "DISODIUM EDTA"
+        ],
+        "saved": false
+      },
+      "compound": {
+        "cid": 6912,
+        "title": "(2S,4R)-Pentane-1,2,3,4,5-Pentol",
+        "chemicalName": "(2R,4S)-pentane-1,2,3,4,5-pentol",
+        "alternatives": [
+          "GlyTouCan:G06874YZ",
+          "RefChem:934805",
+          "G06874YZ",
+          "xylitol",
+          "ribitol"
+        ],
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6912"
+      }
+    },
+    {
+      "barcode": "4005808890576",
+      "name": "NIVEA Soft Moisturising Cream",
+      "selected": "Glycerin",
+      "label": {
+        "text": "Aqua, Glycerin, Myristyl Alcohol, Alcohol Denat., Myristyl Myristate, Cetearyl Glucoside, Coco-Caprylate/Caprate, Glyceryl Stearate, Palmitic Acid, Stearic Acid, Hydrogenated Coco-Glycerides, Simmondsia Chinensis Seed Oil, Tocopherol, Prunus Amygdalus Dulcis Oil, Vegetable Oil, Cetyl Palmitate, Trisodium Ethylenediamine Disuccinate, Sorbitan Stearate, Hydroxypropyl Starch Phosphate, Sodium Hydroxide, Cetearyl Alcohol, Gellan Gum, Xanthan Gum, Myristic Acid, Arachidic Acid, Oleic Acid, Lauric Acid, Disodium Cetearyl Sulfosuccinate, Phenoxyethanol, Tocopheryl Acetate, Parfum, Alpha-Isomethyl Ionone, Acetyl Cedrene, Citral, Limonene, Terpineol, Lavandula Oil",
+        "ingredients": [
+          "Aqua",
+          "Glycerin",
+          "Myristyl Alcohol",
+          "Alcohol Denat.",
+          "Myristyl Myristate",
+          "Cetearyl Glucoside",
+          "Coco-Caprylate/Caprate",
+          "Glyceryl Stearate",
+          "Palmitic Acid",
+          "Stearic Acid",
+          "Hydrogenated Coco-Glycerides",
+          "Simmondsia Chinensis Seed Oil",
+          "Tocopherol",
+          "Prunus Amygdalus Dulcis Oil",
+          "Vegetable Oil",
+          "Cetyl Palmitate",
+          "Trisodium Ethylenediamine Disuccinate",
+          "Sorbitan Stearate",
+          "Hydroxypropyl Starch Phosphate",
+          "Sodium Hydroxide",
+          "Cetearyl Alcohol",
+          "Gellan Gum",
+          "Xanthan Gum",
+          "Myristic Acid",
+          "Arachidic Acid",
+          "Oleic Acid",
+          "Lauric Acid",
+          "Disodium Cetearyl Sulfosuccinate",
+          "Phenoxyethanol",
+          "Tocopheryl Acetate",
+          "Parfum",
+          "Alpha-Isomethyl Ionone",
+          "Acetyl Cedrene",
+          "Citral",
+          "Limonene",
+          "Terpineol",
+          "Lavandula Oil"
+        ],
+        "saved": false
+      },
+      "compound": {
+        "cid": 753,
+        "title": "Glycerol",
+        "chemicalName": "propane-1,2,3-triol",
+        "alternatives": [
+          "glycerin",
+          "Glycerine",
+          "1,2,3-Propanetriol",
+          "Trihydroxypropane",
+          "Glycyl alcohol"
+        ],
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/753"
+      }
+    },
+    {
+      "barcode": "3337875597395",
+      "name": "CeraVe Hydraterende Melk",
+      "selected": "GLYCERIN",
+      "label": {
+        "text": "AQUA/WATER, GLYCERIN, CAPRYLIC/CAPRIC TRIGLYCERIDE, CETEARYL ALCOHOL, CETYL ALCOHOL, DIMETHICONE, PHENOXYETHANOL, POLYSORBATE 20, CETEARETH-20, BEHENTRIMONIUM METHOSULFATE, POLYGLYCERYL-3 DIISOSTEARATE, SODIUM LAUROYL LACTYLATE, ETHYLHEXYLGLYCERIN, POTASSIUM PHOSPHATE, DISODIUM EDTA, DIPOTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, PHYTOSPHINGOSINE, CHOLESTEROL, XANTHAN GUM, CARBOMER, SODIUM HYALURONATE, TOCOPHEROL, CERAMIDE EOP.",
+        "ingredients": [
+          "AQUA/WATER",
+          "GLYCERIN",
+          "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+          "CETEARYL ALCOHOL",
+          "CETYL ALCOHOL",
+          "DIMETHICONE",
+          "PHENOXYETHANOL",
+          "POLYSORBATE 20",
+          "CETEARETH-20",
+          "BEHENTRIMONIUM METHOSULFATE",
+          "POLYGLYCERYL-3 DIISOSTEARATE",
+          "SODIUM LAUROYL LACTYLATE",
+          "ETHYLHEXYLGLYCERIN",
+          "POTASSIUM PHOSPHATE",
+          "DISODIUM EDTA",
+          "DIPOTASSIUM PHOSPHATE",
+          "CERAMIDE NP",
+          "CERAMIDE AP",
+          "PHYTOSPHINGOSINE",
+          "CHOLESTEROL",
+          "XANTHAN GUM",
+          "CARBOMER",
+          "SODIUM HYALURONATE",
+          "TOCOPHEROL",
+          "CERAMIDE EOP"
+        ],
+        "saved": false
+      },
+      "compound": {
+        "cid": 753,
+        "title": "Glycerol",
+        "chemicalName": "propane-1,2,3-triol",
+        "alternatives": [
+          "glycerin",
+          "Glycerine",
+          "1,2,3-Propanetriol",
+          "Trihydroxypropane",
+          "Glycyl alcohol"
+        ],
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/753"
+      }
+    }
+  ],
+  "checks": [
+    "Unmatched blend, stale result cleared, add to bag, saved bag on reload, subtotal and removal",
+    "Exactly one verified product per category; all four filters, homepage and catalogue links, and keyboard navigation work",
+    "Four live labels, four combined views, source links, keyboard disclosure, real photos",
+    "375px product page has no horizontal overflow",
+    "Simulated slow/429 compound request and successful retry",
+    "Simulated unavailable label endpoint and successful retry",
+    "No JavaScript page errors"
+  ]
+}

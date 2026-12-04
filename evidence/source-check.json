@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-12-04T10:00:30.861Z",
+  "browserRun": "2026-12-04T09:56:46.292Z",
+  "providers": [
+    {
+      "url": "https://world.openbeautyfacts.org/api/v3/product/00432401.json?fields=code,ingredients_text",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Niacinamide/property/Title,IUPACName/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/936/synonyms/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/api/v3/product/3401345935571.json?fields=code,ingredients_text",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/XYLITOL/property/Title,IUPACName/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6912/synonyms/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/api/v3/product/4005808890576.json?fields=code,ingredients_text",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Glycerin/property/Title,IUPACName/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/753/synonyms/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/api/v3/product/3337875597395.json?fields=code,ingredients_text",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/GLYCERIN/property/Title,IUPACName/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/753/synonyms/JSON",
+      "status": 200,
+      "matchesBrowser": true
+    }
+  ],
+  "externalLinks": [
+    {
+      "url": "https://www.youtube.com/",
+      "status": 200,
+      "destination": "https://www.youtube.com/"
+    },
+    {
+      "url": "https://www.facebook.com/",
+      "status": 200,
+      "destination": "https://www.facebook.com/"
+    },
+    {
+      "url": "https://web.whatsapp.com/",
+      "status": 200,
+      "destination": "https://web.whatsapp.com/"
+    },
+    {
+      "url": "https://www.figma.com/design/NMW41IDa9X5FAsLPRxMyoq/Projects?node-id=1-5",
+      "status": 200,
+      "destination": "https://www.figma.com/design/NMW41IDa9X5FAsLPRxMyoq/Projects?node-id=1-5"
+    },
+    {
+      "url": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/",
+      "status": 200,
+      "destination": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/"
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest",
+      "status": 200,
+      "destination": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest"
+    },
+    {
+      "url": "https://developers.figma.com/docs/figma-mcp-server/",
+      "status": 200,
+      "destination": "https://developers.figma.com/docs/figma-mcp-server/"
+    },
+    {
+      "url": "https://render.com/docs/deploy-node-express-app",
+      "status": 200,
+      "destination": "https://render.com/docs/deploy-node-express-app"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": 200,
+      "destination": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "status": 200,
+      "destination": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/product/00432401",
+      "status": 200,
+      "destination": "https://world.openbeautyfacts.org/product/00432401/serum-niacinamide-10-cuivre-zinc-aroma-zone"
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+      "status": 200,
+      "destination": "https://pubchem.ncbi.nlm.nih.gov/compound/936"
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/product/3401345935571",
+      "status": 200,
+      "destination": "https://world.openbeautyfacts.org/product/3401345935571/sensibio-h2o-micellar-water-bioderma"
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6912",
+      "status": 200,
+      "destination": "https://pubchem.ncbi.nlm.nih.gov/compound/6912"
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/product/4005808890576",
+      "status": 200,
+      "destination": "https://world.openbeautyfacts.org/product/4005808890576/soft-moisturising-cream-nivea"
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
+      "status": 200,
+      "destination": "https://pubchem.ncbi.nlm.nih.gov/compound/753"
+    },
+    {
+      "url": "https://world.openbeautyfacts.org/product/3337875597395",
+      "status": 200,
+      "destination": "https://world.openbeautyfacts.org/product/3337875597395/moisturising-lotion-cerave"
+    }
+  ]
+}

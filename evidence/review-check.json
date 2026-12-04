@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-04T18:08:35.752Z",
+  "base": "http://127.0.0.1:4202",
+  "browser": "157.0.4341.60",
+  "views": [
+    {
+      "path": "/",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "axePassRules": 24,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/shop.html",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "axePassRules": 23,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/product.html?barcode=4005808890576",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "axePassRules": 23,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/bag.html",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "axePassRules": 12,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/report.html",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "axePassRules": 20,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "horizontalOverflow": false,
+      "axePassRules": 24,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/shop.html",
+      "width": 375,
+      "horizontalOverflow": false,
+      "axePassRules": 23,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/product.html?barcode=4005808890576",
+      "width": 375,
+      "horizontalOverflow": false,
+      "axePassRules": 23,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/bag.html",
+      "width": 375,
+      "horizontalOverflow": false,
+      "axePassRules": 12,
+      "violations": [],
+      "manualReview": []
+    },
+    {
+      "path": "/report.html",
+      "width": 375,
+      "horizontalOverflow": false,
+      "axePassRules": 20,
+      "violations": [],
+      "manualReview": []
+    }
+  ],
+  "links": [
+    {
+      "path": "/#main",
+      "status": 200
+    },
+    {
+      "path": "/index.html",
+      "status": 200
+    },
+    {
+      "path": "/shop.html",
+      "status": 200
+    },
+    {
+      "path": "/#featured",
+      "status": 200
+    },
+    {
+      "path": "/report.html",
+      "status": 200
+    },
+    {
+      "path": "/bag.html",
+      "status": 200
+    },
+    {
+      "path": "/shop.html#catalogue",
+      "status": 200
+    },
+    {
+      "path": "/product.html?barcode=00432401",
+      "status": 200
+    },
+    {
+      "path": "/product.html?barcode=3401345935571",
+      "status": 200
+    },
+    {
+      "path": "/product.html?barcode=4005808890576",
+      "status": 200
+    },
+    {
+      "path": "/product.html?barcode=3337875597395",
+      "status": 200
+    },
+    {
+      "path": "/product.html?barcode=4005808890576#details",
+      "status": 200
+    },
+    {
+      "path": "/report.html#report",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/figma-desktop.xml",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/accessibility-skill.md",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/accessibility-check.json",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/browser-check.json",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/product-and-ingredient.png",
+      "status": 200
+    },
+    {
+      "path": "/report-evidence/source-check.json",
+      "status": 200
+    }
+  ],
+  "checks": [
+    "Homepage search, clear search and all four shop/detail demo prices",
+    "Simulated saved label and missing optional PubChem fields displayed explicitly",
+    "No JavaScript page errors"
+  ]
+}

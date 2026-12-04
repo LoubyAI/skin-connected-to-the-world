@@ -1,0 +1,48 @@
+<frame id="1:5" name="Desktop - 1" x="495" y="-42" width="1440" height="1307">
+  <frame id="2:21" name="Footer" x="0" y="1107" width="1440" height="200">
+    <text id="24:98" name="Skins @Copyright 2026" x="664" y="132" width="112" height="36" />
+    <text id="24:97" name="Contact Address Policy" x="852" y="47" width="193" height="18" />
+    <vector id="24:109" name="Vector" x="453" y="49" width="14.333328247070312" height="14" />
+    <vector id="24:111" name="Vector" x="408" y="51" width="15.99951171875" height="12" />
+    <frame id="24:101" name="fbicon 2" x="496" y="48" width="16" height="16" />
+  </frame>
+  <frame id="2:13" name="Section 3" x="0" y="912" width="1440" height="195">
+    <rounded-rectangle id="22:44" name="serum 1" x="276" y="-2" width="205" height="197" />
+    <text id="22:46" name="Our bestseller Hydrating Serum Soft, glowing and hydrated skin" x="892" y="34" width="247" height="89" />
+    <rounded-rectangle id="22:81" name="Rectangle 1" x="977" y="137" width="77" height="31" />
+    <text id="22:82" name="SHOP NOW" x="982" y="144" width="67" height="18" />
+  </frame>
+  <frame id="2:23" name="Section 2" x="0" y="573" width="1440" height="339">
+    <rounded-rectangle id="10:284" name="serum 1" x="132" y="60" width="230" height="230" />
+    <text id="22:36" name="Serum" x="228" y="304" width="37" height="15" />
+    <rounded-rectangle id="10:285" name="skincleanser 1" x="438" y="60" width="230" height="230" />
+    <rounded-rectangle id="13:286" name="cream 1" x="744" y="60" width="230" height="230" />
+    <rounded-rectangle id="10:283" name="lotion 1" x="1050" y="56" width="234" height="234" />
+    <text id="22:38" name="Cleanser" x="527" y="304" width="51" height="15" />
+    <text id="22:40" name="Cream" x="840" y="301" width="38" height="15" />
+    <text id="22:42" name="Lotion" x="1140" y="304" width="36" height="15" />
+  </frame>
+  <frame id="2:8" name="Section 1" x="0" y="109" width="1440" height="464">
+    <rounded-rectangle id="3:66" name="herophoto 1" x="0" y="-67" width="1440" height="618" />
+  </frame>
+  <frame id="2:3" name="Header" x="0" y="42" width="1440" height="68">
+    <frame id="3:40" name="search" x="993" y="15" width="368" height="38">
+      <frame id="7:138" name="bag 1" x="310" y="11" width="16" height="16" />
+      <frame id="7:136" name="searchicon 1" x="262" y="11" width="16" height="16" />
+      <frame id="7:157" name="Frame" x="286" y="11" width="16" height="16" />
+      <instance id="9:205" name="Search Field" x="26" y="5" width="244" height="28" />
+    </frame>
+    <text id="7:135" name="HOME SHOP ABOUT CONTACT" x="583" y="29" width="341" height="19" />
+    <text id="7:134" name="Skins" x="193" y="13" width="81" height="39" />
+  </frame>
+  <frame id="2:2" name="Over header" x="0" y="0" width="1440" height="42">
+    <text id="5:70" name="Free shipping on orders over 100£" x="254" y="13" width="194" height="16" />
+    <frame id="5:130" name="truckicon 1" x="231" y="13" width="16" height="16" />
+    <vector id="5:131" name="Vector" x="233" y="13" width="14" height="14" />
+    <text id="5:71" name="Get 10% off your first order - Code: WELCOME10" x="973" y="15" width="277" height="12" />
+    <line id="5:129" name="Line 1" x="720" y="0" width="0" height="42" />
+    <frame id="5:132" name="money 1" x="956" y="15" width="12" height="12">
+      <vector id="5:133" name="Vector" x="0" y="0" width="12" height="12" />
+    </frame>
+  </frame>
+</frame>

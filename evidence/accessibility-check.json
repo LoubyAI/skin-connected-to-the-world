@@ -1,0 +1,11 @@
+{
+  "page": "http://127.0.0.1:4201/product.html?barcode=4005808890576",
+  "checkedAt": "2026-12-04T09:56:56.411Z",
+  "engine": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "passRules": 25,
+  "violations": [],
+  "manualReview": []
+}
