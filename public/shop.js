@@ -14,7 +14,6 @@ const remove = document.querySelector('#delete-product')
 const editorStatus = document.querySelector('#editor-status')
 const api = '/api/products'
 const catalogueUrl = document.body.dataset.catalogueUrl
-const searchTerm = new URLSearchParams(location.search).get('q')?.trim() || ''
 const pounds = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' })
 let products = []
 let featured = []
@@ -27,19 +26,12 @@ function showProducts() {
     if (!available && radio.checked) categoryFilter.querySelector('[value=""]').checked = true
   }
   const category = categoryFilter.querySelector(':checked').value
-  const matching = catalogue.filter(product => (!category || product.category === category) &&
-    product.name.toLowerCase().includes(searchTerm.toLowerCase()))
+  const matching = catalogue.filter(product => !category || product.category === category)
   catalogueMessage.classList.toggle('is-empty', matching.length === 0)
   firstProduct.hidden = catalogue.length > 0 || manage.hidden
 
   if (catalogue.length === 0) {
     catalogueStatus.textContent = 'No products yet.'
-  } else if (searchTerm) {
-    catalogueStatus.textContent = `${matching.length} ${matching.length === 1 ? 'product' : 'products'} matching “${searchTerm}”`
-    const reset = document.createElement('a')
-    reset.href = './shop.html#catalogue'
-    reset.textContent = 'Clear search'
-    catalogueStatus.append(' · ', reset)
   } else if (matching.length === 0) {
     catalogueStatus.textContent = 'No products in this category.'
   } else {
@@ -71,14 +63,14 @@ function showProducts() {
 
 async function loadProducts() {
   try {
-    const response = await fetch(catalogueUrl ?? api)
+    const response = await (window.skinStaticFetch || fetch)(catalogueUrl ?? api)
     if (response.status === 429) {
       catalogueStatus.textContent = (await response.json()).error
       return
     }
     if (!response.ok) throw new Error('The catalogue request failed.')
     products = await response.json()
-    const featuredResponse = await fetch('/api/featured')
+    const featuredResponse = await (window.skinStaticFetch || fetch)('/api/featured')
     if (!featuredResponse.ok) throw new Error('The featured products could not load.')
     featured = await featuredResponse.json()
     categoryFilter.disabled = false
@@ -100,7 +92,7 @@ async function saveProduct(method, id, data) {
     options.headers = { 'Content-Type': 'application/json' }
     options.body = JSON.stringify(data)
   }
-  const response = await fetch(url, options)
+  const response = await (window.skinStaticFetch || fetch)(url, options)
   if (response.status === 204) return
   const result = await response.json()
   if (!response.ok) throw new Error(result.error || 'Could not complete the request.')

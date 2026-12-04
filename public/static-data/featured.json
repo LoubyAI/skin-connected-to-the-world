@@ -1,0 +1,38 @@
+[
+  {
+    "barcode": "00432401",
+    "category": "Serum",
+    "pricePence": 950,
+    "name": "Aroma zone Sérum Niacinamide 10%, cuivre & zinc",
+    "imagePath": "./img/00432401.jpg",
+    "imageAlt": "Aroma zone Sérum Niacinamide 10%, cuivre & zinc packaging",
+    "stock": 1
+  },
+  {
+    "barcode": "3401345935571",
+    "category": "Cleanser",
+    "pricePence": 1250,
+    "name": "Bioderma Sensibio H2O Micellar Water",
+    "imagePath": "./img/3401345935571.jpg",
+    "imageAlt": "Bioderma Sensibio H2O Micellar Water packaging",
+    "stock": 1
+  },
+  {
+    "barcode": "4005808890576",
+    "category": "Cream",
+    "pricePence": 650,
+    "name": "NIVEA Soft Moisturising Cream",
+    "imagePath": "./img/4005808890576.jpg",
+    "imageAlt": "NIVEA Soft Moisturising Cream packaging",
+    "stock": 1
+  },
+  {
+    "barcode": "3337875597395",
+    "category": "Lotion",
+    "pricePence": 1500,
+    "name": "CeraVe Hydraterende Melk",
+    "imagePath": "./img/3337875597395.jpg",
+    "imageAlt": "CeraVe Hydraterende Melk packaging",
+    "stock": 1
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "glycerin": {
+    "cid": 753,
+    "title": "Glycerol",
+    "chemicalName": "propane-1,2,3-triol",
+    "alternatives": [
+      "glycerin",
+      "Glycerine",
+      "1,2,3-Propanetriol",
+      "Trihydroxypropane",
+      "Glycyl alcohol"
+    ],
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/753",
+    "saved": true
+  },
+  "niacinamide": {
+    "cid": 936,
+    "title": "Nicotinamide",
+    "chemicalName": "pyridine-3-carboxamide",
+    "alternatives": [
+      "niacinamide",
+      "3-Pyridinecarboxamide",
+      "pyridine-3-carboxamide",
+      "Nicotinic acid amide",
+      "Aminicotin"
+    ],
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+    "saved": true
+  },
+  "xylitol": {
+    "cid": 6912,
+    "title": "(2S,4R)-Pentane-1,2,3,4,5-Pentol",
+    "chemicalName": "(2R,4S)-pentane-1,2,3,4,5-pentol",
+    "alternatives": [
+      "GlyTouCan:G06874YZ",
+      "RefChem:934805",
+      "G06874YZ",
+      "xylitol",
+      "ribitol"
+    ],
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6912",
+    "saved": true
+  }
+}

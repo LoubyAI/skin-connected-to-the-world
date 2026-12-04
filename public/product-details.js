@@ -15,7 +15,7 @@ function link(text, url) {
 }
 
 async function read(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(30000) })
+  const response = await (window.skinStaticFetch || fetch)(url, { signal: AbortSignal.timeout(30000) })
   const data = await response.json()
   if (!response.ok) throw new Error(data.error || 'Could not load this information. Please try again.')
   return data
@@ -66,7 +66,7 @@ async function loadLabel() {
     byId('label-text').textContent = text
     byId('full-label').hidden = false
     byId('lookup').hidden = false
-    byId('label-status').textContent = saved ? 'The live label is unavailable. Showing the saved Open Beauty Facts label from this project.' : 'Open Beauty Facts label · Retrieved by the shop within the last 24 hours.'
+    byId('label-status').textContent = saved ? 'Showing a saved Open Beauty Facts ingredient list (not a live API response).' : ''
     labelState = 'ready'
   } catch {
     labelState = 'idle'
@@ -87,11 +87,11 @@ async function lookup() {
     const heading = document.createElement('h2')
     heading.textContent = data.title
     const chemical = document.createElement('p')
-    chemical.textContent = 'Chemical name: ' + (data.chemicalName || 'None supplied.')
+    chemical.textContent = 'Chemical name: ' + data.chemicalName
     const names = document.createElement('p')
     names.textContent = 'Alternative names: ' + (data.alternatives.join(', ') || 'None supplied.')
     byId('compound').append(heading, chemical, names, link('Original PubChem record · CID ' + data.cid, data.url))
-    byId('lookup-status').textContent = 'PubChem details for ' + term
+    byId('lookup-status').textContent = (data.saved ? 'Saved PubChem example (not live): ' : 'PubChem details for ') + term
   } catch (error) {
     if (request === activeRequest) byId('lookup-status').textContent = error.message
   }

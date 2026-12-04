@@ -1,7 +1,7 @@
 async function showBag() {
   const status = document.querySelector('#bag-message')
   try {
-    const response = await fetch('/api/featured')
+    const response = await (window.skinStaticFetch || fetch)('/api/featured')
     if (!response.ok) throw new Error()
     const products = await response.json()
     function render() {
